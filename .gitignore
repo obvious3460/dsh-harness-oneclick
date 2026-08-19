@@ -1,0 +1,16 @@
+# local harness source (downloaded by the setup script)
+harness/
+
+# portable runtime and stores created by the setup script
+tool/node/
+tool/.pnpm-store/
+tool/harness-src/
+tool/*.zip
+
+# runtime artifacts
+*.log
+dsh-web.pid
+
+# OS noise
+Thumbs.db
+Desktop.ini
